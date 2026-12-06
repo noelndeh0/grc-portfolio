@@ -1,0 +1,7 @@
+{
+  "password_policy": {"min_length": 8, "complexity_rules": false, "breached_password_screening": true, "max_failed_attempts": 5},
+  "authentication": {"mfa_required_all_users": false, "session_timeout_minutes": 15},
+  "network": {"rdp_enabled": true, "telnet_enabled": false, "smbv1_enabled": false, "min_tls_version": "1.0", "firewall_default_action": "deny", "ftp_enabled": true},
+  "logging": {"audit_logging_enabled": true, "log_retention_days": 90},
+  "endpoint": {"edr_agent_running": true}
+}
